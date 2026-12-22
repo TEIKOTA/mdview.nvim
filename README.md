@@ -1,9 +1,26 @@
 # mdview.nvim
 
-書く画面は生の Markdown のまま、読むための表示（画像・GIF・動画・日本語の折り返し込み）を nvim の中の別の窓に出すプラグイン。
-自分用に作ったもので、macOS と Ghostty で使っている。設計と計測は [docs/DESIGN.md](docs/DESIGN.md) にある。
+> English summary: A Neovim plugin that previews Markdown inside Neovim. The buffer you edit stays raw Markdown; a separate window shows images, GIFs, videos, large headings and Japanese-aware line wrapping, using the Kitty graphics protocol. The documentation is in Japanese.
 
-[delphinus/md-render.nvim](https://github.com/delphinus/md-render.nvim)（MIT）を参考にした。
+書く画面は生の Markdown のまま、読むための表示を nvim の中の別の窓に出すプラグイン。自分用に作ったもので、macOS と Ghostty で使っている。
+
+## 何をするか
+
+- **画像・GIF・動画**を、本文の中にそのまま出す。
+- **見出し**を大きく見せる（h1〜h3）。
+- **日本語**を、禁則と文節の切れ目に合わせて折り返す。
+- 書いている md のカーソルに、プレビューが自動で付いてくる。
+- 画像を一覧から選んで、md に入れられる。
+
+設計と計測は [docs/DESIGN.md](docs/DESIGN.md) にある。[delphinus/md-render.nvim](https://github.com/delphinus/md-render.nvim)（MIT）を参考にした。
+
+## 見本
+
+左が書いている md、右がプレビュー（`<leader>ms`）。
+
+![nvim の横並び表示。左は生の Markdown、右は見出し・画像・表を組んだプレビュー](docs/images/readme/split.png)
+
+見本の文章と画像はこのプラグインのために作ったもの（[`docs/images/readme/`](docs/images/readme/)）。
 
 ## 必要なもの
 
